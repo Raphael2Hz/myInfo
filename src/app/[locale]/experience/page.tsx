@@ -18,7 +18,7 @@ export default function ExperiencePage() {
       {/* Timeline */}
       <div className="relative">
         {/* Vertical line */}
-        <div className="absolute left-4 top-0 bottom-0 w-px bg-[var(--accent)]/20" />
+        <div className="absolute left-4 top-0 bottom-0 w-px bg-[#1a4d48]" />
 
         <div className="space-y-10">
           {experiences.map((exp, i) => (

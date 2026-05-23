@@ -82,7 +82,7 @@ export default function HobbiesPage() {
 
       {/* ── Music (featured) ── */}
       <FadeUp delay={80}>
-        <section className="mb-8 p-6 rounded-2xl border border-[var(--accent)]/30 bg-[var(--surface)]">
+        <section className="mb-8 p-6 rounded-2xl border border-[#1a4d48] bg-[#1e2330]">
           <div className="flex items-center gap-3 mb-5">
             <span className="text-[var(--accent)]"><MusicIcon /></span>
             <h2 className="text-2xl font-semibold">{t("music")}</h2>
@@ -102,7 +102,7 @@ export default function HobbiesPage() {
               {recentTracks.map((track, i) => (
                 <li key={i} className="flex items-center gap-3 p-3 rounded-xl bg-[var(--bg)] border border-white/5 hover:border-[var(--accent)]/20 transition-colors">
                   {/* Vinyl placeholder */}
-                  <div className="w-10 h-10 rounded-lg bg-[var(--accent)]/10 border border-[var(--accent)]/20 flex items-center justify-center text-[var(--accent)] shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-[#0d2e2b] border border-[#1a4d48] flex items-center justify-center text-[#2dd4bf] shrink-0">
                     <NoteIcon />
                   </div>
                   <div className="min-w-0">

@@ -48,7 +48,7 @@ export default function AboutPage() {
       <FadeUp>
         <div className="flex flex-col sm:flex-row items-center sm:items-start gap-8 mb-12">
           {/* Avatar — replace /avatar.jpg with your actual photo */}
-          <div className="shrink-0 w-32 h-32 rounded-full overflow-hidden border-2 border-[var(--accent)]/40 bg-[var(--surface)] flex items-center justify-center">
+          <div className="shrink-0 w-32 h-32 rounded-full overflow-hidden border-2 border-[#2dd4bf] bg-[#1e2330] flex items-center justify-center">
             {/* Uncomment below and add /public/avatar.jpg to use a real photo:
             <Image src="/avatar.jpg" alt="Hongzhuo Zeng" width={128} height={128} className="object-cover w-full h-full" />
             */}
@@ -76,7 +76,7 @@ export default function AboutPage() {
             {skills.map((skill) => (
               <span
                 key={skill}
-                className="px-3 py-1 rounded-full text-sm border border-[var(--accent)]/30 text-[var(--accent)] bg-[var(--accent)]/5"
+                className="px-3 py-1 rounded-full text-sm border border-[#2dd4bf] text-[#2dd4bf] bg-[#0d2e2b]"
               >
                 {skill}
               </span>

@@ -45,7 +45,7 @@ export default function Navbar() {
 
         <button
           onClick={toggleLocale}
-          className="ml-2 px-3 py-1 rounded-full border border-[var(--accent)]/50 text-[var(--accent)] text-xs font-medium hover:bg-[var(--accent)] hover:text-[var(--bg)] transition-all duration-200"
+          className="ml-2 px-3 py-1 rounded-full border border-[#2dd4bf] text-[#2dd4bf] text-xs font-medium hover:bg-[#2dd4bf] hover:text-[#0f1117] transition-all duration-200"
         >
           {locale === "en" ? "中文" : "EN"}
         </button>
