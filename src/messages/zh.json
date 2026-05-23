@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "about": "关于我",
+    "experience": "经历",
+    "projects": "项目",
+    "hobbies": "爱好"
+  },
+  "home": {
+    "greeting": "你好，我是",
+    "name": "曾弘焯",
+    "tagline": "努力变得更好！",
+    "cta_about": "关于我",
+    "cta_projects": "查看项目"
+  },
+  "about": {
+    "title": "关于我",
+    "bio": "我是曾弘焯，拥有 2 年以上数据分析经验，能够将复杂的数据转化为清晰的洞见，为业务决策提供支持。熟练运用统计方法和数据可视化工具来识别趋势、预测结果并优化流程。精通 SQL、Python、Excel、R，并熟练使用 Tableau 等可视化工具。",
+    "education_title": "教育背景",
+    "skills_title": "技能"
+  },
+  "experience": {
+    "title": "经历"
+  },
+  "hobbies": {
+    "title": "爱好",
+    "music": "音乐",
+    "gaming": "游戏",
+    "basketball": "篮球",
+    "fitness": "健身"
+  },
+  "projects": {
+    "title": "项目",
+    "github": "GitHub",
+    "demo": "演示",
+    "tableau": "Tableau 仪表盘"
+  }
+}

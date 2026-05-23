@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "hobbies": "Hobbies"
+  },
+  "home": {
+    "greeting": "Hi, I'm",
+    "name": "Hongzhuo Zeng",
+    "tagline": "trying to be better!",
+    "cta_about": "About Me",
+    "cta_projects": "View Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "bio": "I'm Hongzhuo (Raphael) Zeng, a Data Analyst with internship experience in product analytics, KPI reporting, A/B testing, and dashboard automation. I'm proficient in SQL, Python, Tableau, and Excel for analyzing user behavior, improving reporting accuracy, and supporting data-driven business decisions.",
+    "education_title": "Education",
+    "skills_title": "Skills"
+  },
+  "experience": {
+    "title": "Experience"
+  },
+  "hobbies": {
+    "title": "Hobbies",
+    "music": "Music",
+    "gaming": "Gaming",
+    "basketball": "Basketball",
+    "fitness": "Fitness"
+  },
+  "projects": {
+    "title": "Projects",
+    "github": "GitHub",
+    "demo": "Demo",
+    "tableau": "Tableau Dashboard"
+  }
+}
